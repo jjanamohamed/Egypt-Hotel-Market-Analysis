@@ -14,7 +14,7 @@ Mahy EmadEldin Omar — 23-101079
 
 Malak Mohamed Ali — 23-101124
 
-## Supervised By:
+## Supervised By
 
 * Dr. Mohamed Taher ElRefaei
 
@@ -23,12 +23,12 @@ Malak Mohamed Ali — 23-101124
 * TA Nadine Elsaeed
 
 
-## Dataset:
+## Dataset
 Source: Kaggle – Egypt Hotels Dataset
 
 Rows: 947  I  Columns: 19
 
-#### Content Includes:
+#### Content Includes
 
 * Hotel name, type, coordinates
 
@@ -73,7 +73,7 @@ Data from online review platforms containing real guest feedback and ratings.
 
 Scatter plots, Box plots, Violin plots, Bar charts, Histograms, and Heatmaps
 
-## Key Findings:
+## Key Findings
 * No strong correlation between price and rating — affordable hotels can offer excellent service.
 
 * Hotels generally outperform vacation rentals in guest satisfaction.
@@ -86,7 +86,7 @@ Scatter plots, Box plots, Violin plots, Bar charts, Histograms, and Heatmaps
 
 * Moderate correlation between price and satisfaction (r ≈ 0.373).
 
-## Limitations:
+## Limitations
 * Subjectivity in ratings
 
 * Possible sampling bias toward popular destinations
